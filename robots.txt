@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://malachite40.github.io/luz-verde-site/sitemap.xml
